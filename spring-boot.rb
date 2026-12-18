@@ -2,9 +2,9 @@ require 'formula'
 
 class SpringBoot < Formula
   homepage 'https://spring.io/projects/spring-boot'
-  url 'https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.tar.gz'
-  version '4.2.0'
-  sha256 'd7fbfd1646214edea8a1db521df5a2c50d4d8cd60e6214a652b4e062e2af75e9'
+  url 'https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.0.11/spring-boot-cli-4.0.11-bin.tar.gz'
+  version '4.0.11'
+  sha256 '7966d68965ed08f707e152bb881d4921e428e92a24fbd238b793c4905f7edd52'
 
   def install
     libexec.install Dir["./*"]
